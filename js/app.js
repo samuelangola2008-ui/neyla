@@ -43,10 +43,12 @@
   function tarjeta(p) {
     const est = estado(p.disponible);
     const agotado = est === "agotado";
+    // Los productos con tipo "otro" (patacones, etc.) no se llaman "boli" en el mensaje
+    const consulta = p.tipo === "otro" ? p.nombre : `el boli de ${p.nombre}`;
     return `
       <article class="card ${agotado ? "is-agotado" : ""}" data-estado="${est}">
         <div class="card-img">
-          <img src="${esc(p.imagen)}" alt="Boli de ${esc(p.nombre)}" loading="lazy" width="400" height="400" data-fallback="🍦">
+          <img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" width="400" height="400" data-fallback="🍦">
           <span class="badge badge-${est}">${etiqueta[est]}</span>
         </div>
         <div class="card-body">
@@ -54,7 +56,7 @@
           ${tipoTxt[p.tipo] ? `<span class="tipo-tag tipo-${p.tipo}">${tipoTxt[p.tipo]}</span>` : ""}
           <p class="desc">${esc(p.descripcion)}</p>
           <p class="precio">${precioTxt(p)}</p>
-          <a href="#" class="btn btn-wa btn-sm" data-wa="producto" data-sabor="${esc(p.nombre)}">
+          <a href="#" class="btn btn-wa btn-sm" data-wa="producto" data-sabor="${esc(consulta)}">
             ${agotado ? "Preguntar cuándo habrá" : "Consultar por WhatsApp"}
           </a>
         </div>

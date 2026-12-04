@@ -38,6 +38,6 @@ const CONFIG = {
   mensajes: {
     general: "Hola, buenas tardes. Quisiera saber qué bolis tienes disponibles y cuáles son sus precios.",
     pedido: "Hola, buenas tardes. Quisiera hacer un pedido de bolis.",
-    producto: (sabor) => `Hola, Neyla. Estoy interesado(a) en el boli de ${sabor}. ¿Está disponible y cuál es su precio?`
+    producto: (item) => `Hola, Neyla. Estoy interesado(a) en ${item}. ¿Está disponible y cuál es su precio?`
   }
 };
