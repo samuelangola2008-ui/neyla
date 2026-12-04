@@ -1,0 +1,2 @@
+Coloca aquí tus videos con estos nombres: video-01.mp4, video-02.mp4, video-03.mp4
+Recomendado: formato MP4 (H.264), 720p, idealmente menos de 20 MB cada uno.

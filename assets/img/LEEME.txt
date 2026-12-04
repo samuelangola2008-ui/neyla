@@ -1,0 +1,4 @@
+Coloca aquí tus fotos reales con estos nombres:
+  boli-01.jpg ... boli-25.jpg   (cuadradas, ~800x800 px, menos de 200 KB cada una)
+  hero.jpg                      (foto destacada de la portada)
+Mientras no existan, la página muestra un espacio de color con el nombre del archivo.

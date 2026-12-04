@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BOLIS DE NEYLA | Refresca tu día</title>
+  <meta name="description" content="Bolis artesanales de varios sabores. Consulta y pide por WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#inicio" class="logo">🍧 BOLIS DE NEYLA</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#nosotros">Sobre nosotros</a>
+      <a href="#sabores">Nuestros sabores</a>
+      <a href="#videos">Nuestros videos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <h1>BOLIS DE NEYLA</h1>
+        <p class="lema">¡Refresca tu día con nuestros deliciosos bolis!</p>
+        <div class="hero-btns">
+          <a href="#sabores" class="btn btn-primary">Ver nuestros sabores</a>
+          <a href="#" class="btn btn-wa" data-wa="general">💬 Consultar por WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <!-- Reemplaza assets/img/hero.jpg por una foto real -->
+        <img src="assets/img/hero.jpg" alt="Bolis de Neyla" data-fallback="🍧">
+      </div>
+    </section>
+
+    <!-- SOBRE NOSOTROS -->
+    <section class="section alt" id="nosotros">
+      <h2>Sobre nosotros</h2>
+      <p class="intro" id="sobreTexto">
+        Somos <strong>Bolis de Neyla</strong>, un emprendimiento dedicado a preparar bolis fríos y llenos de sabor.
+        Cada boli se hace pensando en refrescar tu día. ¡Escríbenos y haz tu pedido!
+      </p>
+      <div class="valores">
+        <div class="valor">🍓<h3>Frescura</h3><p>Sabores que refrescan.</p></div>
+        <div class="valor">⭐<h3>Calidad</h3><p>Hechos con dedicación.</p></div>
+        <div class="valor">🤝<h3>Confianza</h3><p>Atención directa por WhatsApp.</p></div>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="section" id="sabores">
+      <h2>Nuestros sabores</h2>
+      <p class="intro">Elige tu favorito y consúltanos directamente por WhatsApp, sin registrarte.</p>
+      <div class="filtros" role="group" aria-label="Filtrar por disponibilidad">
+        <button class="chip activo" data-filtro="todos">Todos</button>
+        <button class="chip" data-filtro="disponible">Disponibles</button>
+        <button class="chip" data-filtro="agotado">Agotados</button>
+      </div>
+      <div class="grid" id="catalogo"></div>
+      <div class="center">
+        <a href="#" class="btn btn-wa" data-wa="general">¿Qué bolis tienes disponibles?</a>
+      </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section class="section alt" id="videos">
+      <h2>Conoce nuestros bolis</h2>
+      <p class="intro">Mira cómo preparamos nuestros bolis. (Nuestros videos)</p>
+      <div class="videos">
+        <figure class="video-card"><video controls preload="metadata" playsinline><source src="assets/videos/video-01.mp4" type="video/mp4"></video><figcaption>Video 1</figcaption></figure>
+        <figure class="video-card"><video controls preload="metadata" playsinline><source src="assets/videos/video-02.mp4" type="video/mp4"></video><figcaption>Video 2</figcaption></figure>
+        <figure class="video-card"><video controls preload="metadata" playsinline><source src="assets/videos/video-03.mp4" type="video/mp4"></video><figcaption>Video 3</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contacto">
+      <h2>Contacto</h2>
+      <p class="intro">¿Quieres hacer un pedido o tienes dudas? Escríbenos.</p>
+      <div class="center contacto-btns">
+        <a href="#" class="btn btn-wa" data-wa="general">¿Qué bolis tienes disponibles?</a>
+        <a href="#" class="btn btn-primary" data-wa="pedido">Quiero hacer un pedido</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>BOLIS DE NEYLA</strong>
+    <p id="footWa"></p>
+    <div class="redes" id="redes"></div>
+    <small>© <span id="anio"></span> Bolis de Neyla. Todos los derechos reservados.</small>
+  </footer>
+
+  <!-- Botones flotantes -->
+  <a href="#" class="fab fab-wa" data-wa="general" aria-label="Escribir por WhatsApp">💬</a>
+  <a href="#inicio" class="fab fab-top" id="toTop" aria-label="Volver al inicio">↑</a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="productos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
