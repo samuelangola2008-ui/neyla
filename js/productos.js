@@ -13,16 +13,16 @@ const PRODUCTOS = [
     nombre: "patacones",
     descripcion: "carne pollo salsa verde",
     tipo: "",
-    precio: null,
+    precio: 15000,
     imagen: "assets/img/img-1.jpg",
     disponible: "consultar"
   },
   {
     id: 2,
-    nombre: "Sabor 02",
-    descripcion: "Descripción del sabor 02",
+    nombre: "patacon",
+    descripcion: "pollo y carne",
     tipo: "",
-    precio: null,
+    precio: 15000,
     imagen: "assets/img/img-2.jpg",
     disponible: "consultar"
   },
@@ -31,7 +31,7 @@ const PRODUCTOS = [
     nombre: "aborrajados de plátano con queso",
     descripcion: "aborrajados de plátano",
     tipo: "",
-    precio: null,
+    precio: 8000 ,
     imagen: "assets/img/img-3.jpg",
     disponible: "consultar"
   },
